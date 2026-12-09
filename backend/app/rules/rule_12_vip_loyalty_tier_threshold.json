@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-12-vip-loyalty-tier-threshold",
+  "description": "CRM VIP tier spend threshold rule",
+  "sample_month": 2,
+  "sample_day": 14,
+  "expected_multiplier": 1.0
+}
