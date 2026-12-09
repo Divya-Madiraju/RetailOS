@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-15-supplier-otif-sla",
+  "description": "Vendor on-time-in-full delivery SLA rule",
+  "sample_month": 5,
+  "sample_day": 3,
+  "expected_multiplier": 1.0
+}
