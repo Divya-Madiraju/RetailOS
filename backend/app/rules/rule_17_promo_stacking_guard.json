@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-17-promo-stacking-guard",
+  "description": "Promotion discount stacking cap rule",
+  "sample_month": 7,
+  "sample_day": 25,
+  "expected_multiplier": 1.0
+}
