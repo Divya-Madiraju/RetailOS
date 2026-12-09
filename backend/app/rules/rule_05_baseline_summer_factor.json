@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-05-baseline-summer-factor",
+  "description": "Baseline summer demand multiplier rule",
+  "sample_month": 7,
+  "sample_day": 10,
+  "expected_multiplier": 1.0
+}
