@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-08-high-value-void-guard",
+  "description": "High-value POS void authorization rule",
+  "sample_month": 5,
+  "sample_day": 18,
+  "expected_multiplier": 1.0
+}
