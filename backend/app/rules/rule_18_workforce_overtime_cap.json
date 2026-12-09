@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-18-workforce-overtime-cap",
+  "description": "Weekly shift overtime alert threshold rule",
+  "sample_month": 8,
+  "sample_day": 29,
+  "expected_multiplier": 1.0
+}
