@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-11-perishable-expiry-alert",
+  "description": "Perishable SKU expiry warning lead rule",
+  "sample_month": 10,
+  "sample_day": 5,
+  "expected_multiplier": 1.0
+}
