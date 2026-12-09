@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-16-markdown-margin-floor",
+  "description": "Automated markdown gross margin floor rule",
+  "sample_month": 6,
+  "sample_day": 19,
+  "expected_multiplier": 1.0
+}
