@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-06-baseline-autumn-factor",
+  "description": "Baseline autumn demand multiplier rule",
+  "sample_month": 9,
+  "sample_day": 20,
+  "expected_multiplier": 1.0
+}
