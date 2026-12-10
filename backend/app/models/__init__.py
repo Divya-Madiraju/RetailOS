@@ -48,6 +48,12 @@ from app.models.procurement import (
     SupplierPayment,
     SupplierQuotation,
 )
+from app.models.sales import (
+    ReturnRequest,
+    ReturnRequestItem,
+    SalesOrder,
+    SalesOrderItem,
+)
 from app.models.store import (
     BranchMetricSnapshot,
     BranchStaffAssignment,
@@ -83,8 +89,12 @@ __all__ = [
     "ReconciliationLine",
     "Region",
     "RegisterSession",
+    "ReturnRequest",
+    "ReturnRequestItem",
     "Role",
     "RolePermission",
+    "SalesOrder",
+    "SalesOrderItem",
     "StockBatch",
     "StockMovement",
     "StockTransfer",
