@@ -1,12 +1,13 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { AppShell } from "./components/layout/AppShell";
 import { AuthProvider, useAuth } from "./context/AuthContext";
+import { AnalyticsBIPage } from "./pages/AnalyticsBIPage";
+import { AutomationPage } from "./pages/AutomationPage";
 import { CRMPage } from "./pages/CRMPage";
 import { CatalogPage } from "./pages/CatalogPage";
 import { FinancePage } from "./pages/FinancePage";
 import { InventoryPage } from "./pages/InventoryPage";
 import { LoginPage } from "./pages/LoginPage";
-import { ModulePlaceholderPage } from "./pages/ModulePlaceholderPage";
 import { OverviewPage } from "./pages/OverviewPage";
 import { POSTerminalPage } from "./pages/POSTerminalPage";
 import { ProcurementPage } from "./pages/ProcurementPage";
@@ -37,24 +38,8 @@ function ProtectedRoutes() {
         <Route path="/crm" element={<CRMPage />} />
         <Route path="/workforce" element={<WorkforcePage />} />
         <Route path="/finance" element={<FinancePage />} />
-        <Route
-          path="/analytics"
-          element={
-            <ModulePlaceholderPage
-              title="BI & ML Studio"
-              description="Demand forecasting, customer churn, pricing, and fraud intelligence."
-            />
-          }
-        />
-        <Route
-          path="/automation"
-          element={
-            <ModulePlaceholderPage
-              title="Automation Center"
-              description="Event-driven retail rules, alerts, and approval workflows."
-            />
-          }
-        />
+        <Route path="/analytics" element={<AnalyticsBIPage />} />
+        <Route path="/automation" element={<AutomationPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
