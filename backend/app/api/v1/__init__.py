@@ -3,8 +3,10 @@
 from fastapi import APIRouter
 
 from app.api.v1.auth import router as auth_router
+from app.api.v1.automation import router as automation_router
 from app.api.v1.catalog import router as catalog_router
 from app.api.v1.crm import router as crm_router
+from app.api.v1.enterprise import router as enterprise_router
 from app.api.v1.finance import router as finance_router
 from app.api.v1.intelligence import router as intelligence_router
 from app.api.v1.inventory import router as inventory_router
@@ -26,3 +28,5 @@ api_v1_router.include_router(sales_router)
 api_v1_router.include_router(workforce_router)
 api_v1_router.include_router(finance_router)
 api_v1_router.include_router(intelligence_router)
+api_v1_router.include_router(automation_router)
+api_v1_router.include_router(enterprise_router)
