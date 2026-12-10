@@ -1,5 +1,13 @@
 """SQLAlchemy ORM models for RetailOS."""
 
+from app.models.catalog import (
+    Barcode,
+    Category,
+    PriceHistory,
+    Product,
+    ProductBundleItem,
+    ProductVariant,
+)
 from app.models.identity import (
     AuditLog,
     Organization,
@@ -18,10 +26,16 @@ from app.models.store import (
 
 __all__ = [
     "AuditLog",
+    "Barcode",
     "BranchMetricSnapshot",
     "BranchStaffAssignment",
+    "Category",
     "Organization",
     "Permission",
+    "PriceHistory",
+    "Product",
+    "ProductBundleItem",
+    "ProductVariant",
     "Region",
     "Role",
     "RolePermission",
