@@ -8,6 +8,12 @@ from app.models.catalog import (
     ProductBundleItem,
     ProductVariant,
 )
+from app.models.crm import (
+    Customer,
+    CustomerFeedback,
+    LoyaltyPointLedger,
+    LoyaltyProgram,
+)
 from app.models.identity import (
     AuditLog,
     Organization,
@@ -48,8 +54,12 @@ __all__ = [
     "BranchStaffAssignment",
     "CashRegister",
     "Category",
+    "Customer",
+    "CustomerFeedback",
     "InventoryBalance",
     "InventoryReconciliation",
+    "LoyaltyPointLedger",
+    "LoyaltyProgram",
     "Organization",
     "POSOrder",
     "POSOrderItem",
