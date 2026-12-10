@@ -1,0 +1,9 @@
+{
+  "title": "RetailOS Omnichannel KPIs",
+  "panels": [
+    "Gross Sales",
+    "POS Throughput",
+    "Stockout Alerts",
+    "Return Fraud Flags"
+  ]
+}
