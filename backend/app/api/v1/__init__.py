@@ -7,6 +7,7 @@ from app.api.v1.catalog import router as catalog_router
 from app.api.v1.crm import router as crm_router
 from app.api.v1.inventory import router as inventory_router
 from app.api.v1.pos import router as pos_router
+from app.api.v1.procurement import router as procurement_router
 from app.api.v1.stores import router as stores_router
 
 api_v1_router = APIRouter()
@@ -16,3 +17,4 @@ api_v1_router.include_router(catalog_router)
 api_v1_router.include_router(inventory_router)
 api_v1_router.include_router(pos_router)
 api_v1_router.include_router(crm_router)
+api_v1_router.include_router(procurement_router)

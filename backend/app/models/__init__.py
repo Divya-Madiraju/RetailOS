@@ -40,6 +40,14 @@ from app.models.pos import (
     POSPayment,
     RegisterSession,
 )
+from app.models.procurement import (
+    GoodsReceipt,
+    PurchaseOrder,
+    PurchaseOrderItem,
+    Supplier,
+    SupplierPayment,
+    SupplierQuotation,
+)
 from app.models.store import (
     BranchMetricSnapshot,
     BranchStaffAssignment,
@@ -56,6 +64,7 @@ __all__ = [
     "Category",
     "Customer",
     "CustomerFeedback",
+    "GoodsReceipt",
     "InventoryBalance",
     "InventoryReconciliation",
     "LoyaltyPointLedger",
@@ -69,6 +78,8 @@ __all__ = [
     "Product",
     "ProductBundleItem",
     "ProductVariant",
+    "PurchaseOrder",
+    "PurchaseOrderItem",
     "ReconciliationLine",
     "Region",
     "RegisterSession",
@@ -79,6 +90,9 @@ __all__ = [
     "StockTransfer",
     "StockTransferItem",
     "StoreBranch",
+    "Supplier",
+    "SupplierPayment",
+    "SupplierQuotation",
     "User",
     "UserSession",
     "Warehouse",
