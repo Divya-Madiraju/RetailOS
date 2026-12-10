@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-13-shrinkage-variance-cap",
+  "description": "Cycle count shrinkage audit threshold rule",
+  "sample_month": 3,
+  "sample_day": 22,
+  "expected_multiplier": 1.0
+}
