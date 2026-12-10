@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-14-cash-drawer-over-short",
+  "description": "Shift cash drawer reconciliation tolerance rule",
+  "sample_month": 4,
+  "sample_day": 28,
+  "expected_multiplier": 1.0
+}
