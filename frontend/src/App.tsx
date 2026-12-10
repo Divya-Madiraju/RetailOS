@@ -1,12 +1,17 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { AppShell } from "./components/layout/AppShell";
 import { AuthProvider, useAuth } from "./context/AuthContext";
+import { CRMPage } from "./pages/CRMPage";
 import { CatalogPage } from "./pages/CatalogPage";
+import { FinancePage } from "./pages/FinancePage";
 import { InventoryPage } from "./pages/InventoryPage";
 import { LoginPage } from "./pages/LoginPage";
 import { ModulePlaceholderPage } from "./pages/ModulePlaceholderPage";
 import { OverviewPage } from "./pages/OverviewPage";
 import { POSTerminalPage } from "./pages/POSTerminalPage";
+import { ProcurementPage } from "./pages/ProcurementPage";
+import { SalesReturnsPage } from "./pages/SalesReturnsPage";
+import { WorkforcePage } from "./pages/WorkforcePage";
 
 function ProtectedRoutes() {
   const { user, loading } = useAuth();
@@ -27,51 +32,11 @@ function ProtectedRoutes() {
         <Route path="/pos" element={<POSTerminalPage />} />
         <Route path="/catalog" element={<CatalogPage />} />
         <Route path="/inventory" element={<InventoryPage />} />
-        <Route
-          path="/sales"
-          element={
-            <ModulePlaceholderPage
-              title="Sales & Returns"
-              description="Omnichannel orders and return approvals."
-            />
-          }
-        />
-        <Route
-          path="/procurement"
-          element={
-            <ModulePlaceholderPage
-              title="Procurement & Suppliers"
-              description="Supplier scorecards, POs, and goods receiving."
-            />
-          }
-        />
-        <Route
-          path="/crm"
-          element={
-            <ModulePlaceholderPage
-              title="Customers & Loyalty"
-              description="CRM profiles, reward points, and feedback."
-            />
-          }
-        />
-        <Route
-          path="/workforce"
-          element={
-            <ModulePlaceholderPage
-              title="Stores & Workforce"
-              description="Multi-branch management, shifts, attendance, and payroll."
-            />
-          }
-        />
-        <Route
-          path="/finance"
-          element={
-            <ModulePlaceholderPage
-              title="Financials & P&L"
-              description="Invoices, expenses, settlements, and profit & loss."
-            />
-          }
-        />
+        <Route path="/sales" element={<SalesReturnsPage />} />
+        <Route path="/procurement" element={<ProcurementPage />} />
+        <Route path="/crm" element={<CRMPage />} />
+        <Route path="/workforce" element={<WorkforcePage />} />
+        <Route path="/finance" element={<FinancePage />} />
         <Route
           path="/analytics"
           element={
