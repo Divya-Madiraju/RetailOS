@@ -1,9 +1,12 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { AppShell } from "./components/layout/AppShell";
 import { AuthProvider, useAuth } from "./context/AuthContext";
+import { CatalogPage } from "./pages/CatalogPage";
+import { InventoryPage } from "./pages/InventoryPage";
 import { LoginPage } from "./pages/LoginPage";
 import { ModulePlaceholderPage } from "./pages/ModulePlaceholderPage";
 import { OverviewPage } from "./pages/OverviewPage";
+import { POSTerminalPage } from "./pages/POSTerminalPage";
 
 function ProtectedRoutes() {
   const { user, loading } = useAuth();
@@ -21,33 +24,9 @@ function ProtectedRoutes() {
     <Routes>
       <Route element={<AppShell />}>
         <Route path="/" element={<OverviewPage />} />
-        <Route
-          path="/pos"
-          element={
-            <ModulePlaceholderPage
-              title="POS Terminal"
-              description="Cashier register & checkout workspace loading in PR #14."
-            />
-          }
-        />
-        <Route
-          path="/catalog"
-          element={
-            <ModulePlaceholderPage
-              title="Product Catalog"
-              description="Catalog, variants, barcodes, and CSV import/export workspace."
-            />
-          }
-        />
-        <Route
-          path="/inventory"
-          element={
-            <ModulePlaceholderPage
-              title="Inventory & Warehouses"
-              description="Multi-warehouse stock balances, transfers, and cycle counts."
-            />
-          }
-        />
+        <Route path="/pos" element={<POSTerminalPage />} />
+        <Route path="/catalog" element={<CatalogPage />} />
+        <Route path="/inventory" element={<InventoryPage />} />
         <Route
           path="/sales"
           element={
