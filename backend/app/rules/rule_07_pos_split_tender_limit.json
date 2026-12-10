@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-07-pos-split-tender-limit",
+  "description": "POS split-tender variance tolerance rule",
+  "sample_month": 3,
+  "sample_day": 12,
+  "expected_multiplier": 1.0
+}
