@@ -14,6 +14,12 @@ from app.models.crm import (
     LoyaltyPointLedger,
     LoyaltyProgram,
 )
+from app.models.finance import (
+    DailySettlement,
+    ExpenseRecord,
+    FinancialLedgerEntry,
+    Invoice,
+)
 from app.models.identity import (
     AuditLog,
     Organization,
@@ -78,10 +84,14 @@ __all__ = [
     "Category",
     "Customer",
     "CustomerFeedback",
+    "DailySettlement",
     "EmployeeProfile",
+    "ExpenseRecord",
+    "FinancialLedgerEntry",
     "GoodsReceipt",
     "InventoryBalance",
     "InventoryReconciliation",
+    "Invoice",
     "LeaveRequest",
     "LoyaltyPointLedger",
     "LoyaltyProgram",
