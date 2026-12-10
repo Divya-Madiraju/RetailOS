@@ -29,6 +29,12 @@ from app.models.identity import (
     User,
     UserSession,
 )
+from app.models.intelligence import (
+    CompetitorPriceSnapshot,
+    ForecastRun,
+    FraudInvestigation,
+    MarketingCampaign,
+)
 from app.models.inventory import (
     InventoryBalance,
     InventoryReconciliation,
@@ -82,12 +88,15 @@ __all__ = [
     "BranchStaffAssignment",
     "CashRegister",
     "Category",
+    "CompetitorPriceSnapshot",
     "Customer",
     "CustomerFeedback",
     "DailySettlement",
     "EmployeeProfile",
     "ExpenseRecord",
     "FinancialLedgerEntry",
+    "ForecastRun",
+    "FraudInvestigation",
     "GoodsReceipt",
     "InventoryBalance",
     "InventoryReconciliation",
@@ -95,6 +104,7 @@ __all__ = [
     "LeaveRequest",
     "LoyaltyPointLedger",
     "LoyaltyProgram",
+    "MarketingCampaign",
     "Organization",
     "POSOrder",
     "POSOrderItem",
