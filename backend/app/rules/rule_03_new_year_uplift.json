@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-03-new-year-uplift",
+  "description": "January New Year week demand uplift rule",
+  "sample_month": 1,
+  "sample_day": 3,
+  "expected_multiplier": 1.15
+}
