@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-09-return-window-policy",
+  "description": "Omnichannel 30-day return window rule",
+  "sample_month": 6,
+  "sample_day": 8,
+  "expected_multiplier": 1.0
+}
