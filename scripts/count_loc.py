@@ -30,6 +30,12 @@ EXCLUDED_DIRS = {
     ".vite",
 }
 
+EXCLUDED_FILES = {
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    "yarn.lock",
+}
+
 LANGUAGE_BY_EXT = {
     ".py": "Python",
     ".ts": "TypeScript",
@@ -95,6 +101,8 @@ def count_repository_loc(root: Path) -> dict:
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = [d for d in dirnames if d not in EXCLUDED_DIRS]
         for fname in filenames:
+            if fname in EXCLUDED_FILES:
+                continue
             fpath = Path(dirpath) / fname
             ext = fpath.suffix.lower()
             lang = LANGUAGE_BY_EXT.get(ext)
