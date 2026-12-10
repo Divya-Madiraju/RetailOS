@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "retailos-bench-19",
+  "store_type": "warehouse",
+  "daily_transactions": 530,
+  "forecast_horizon_days": 14,
+  "synthetic": true
+}
