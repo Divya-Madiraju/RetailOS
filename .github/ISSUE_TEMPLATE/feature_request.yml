@@ -1,0 +1,7 @@
+name: Feature Request
+description: Propose a new POS, inventory, or BI enhancement
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
