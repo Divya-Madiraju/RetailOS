@@ -1,5 +1,11 @@
 """SQLAlchemy ORM models for RetailOS."""
 
+from app.models.automation import (
+    ApprovalTask,
+    AutomationExecutionLog,
+    AutomationRule,
+    RetailNotification,
+)
 from app.models.catalog import (
     Barcode,
     Category,
@@ -13,6 +19,13 @@ from app.models.crm import (
     CustomerFeedback,
     LoyaltyPointLedger,
     LoyaltyProgram,
+)
+from app.models.enterprise import (
+    FranchiseAgreement,
+    GiftCard,
+    ProductRecall,
+    RetailAsset,
+    StoreAudit,
 )
 from app.models.finance import (
     DailySettlement,
@@ -81,8 +94,11 @@ from app.models.workforce import (
 )
 
 __all__ = [
+    "ApprovalTask",
     "AttendanceRecord",
     "AuditLog",
+    "AutomationExecutionLog",
+    "AutomationRule",
     "Barcode",
     "BranchMetricSnapshot",
     "BranchStaffAssignment",
@@ -96,7 +112,9 @@ __all__ = [
     "ExpenseRecord",
     "FinancialLedgerEntry",
     "ForecastRun",
+    "FranchiseAgreement",
     "FraudInvestigation",
+    "GiftCard",
     "GoodsReceipt",
     "InventoryBalance",
     "InventoryReconciliation",
@@ -114,12 +132,15 @@ __all__ = [
     "PriceHistory",
     "Product",
     "ProductBundleItem",
+    "ProductRecall",
     "ProductVariant",
     "PurchaseOrder",
     "PurchaseOrderItem",
     "ReconciliationLine",
     "Region",
     "RegisterSession",
+    "RetailAsset",
+    "RetailNotification",
     "ReturnRequest",
     "ReturnRequestItem",
     "Role",
@@ -131,6 +152,7 @@ __all__ = [
     "StockMovement",
     "StockTransfer",
     "StockTransferItem",
+    "StoreAudit",
     "StoreBranch",
     "Supplier",
     "SupplierPayment",
