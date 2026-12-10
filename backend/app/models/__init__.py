@@ -9,13 +9,23 @@ from app.models.identity import (
     User,
     UserSession,
 )
+from app.models.store import (
+    BranchMetricSnapshot,
+    BranchStaffAssignment,
+    Region,
+    StoreBranch,
+)
 
 __all__ = [
     "AuditLog",
+    "BranchMetricSnapshot",
+    "BranchStaffAssignment",
     "Organization",
     "Permission",
+    "Region",
     "Role",
     "RolePermission",
+    "StoreBranch",
     "User",
     "UserSession",
 ]
