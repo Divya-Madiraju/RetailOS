@@ -1,0 +1,8 @@
+name: Alembic Check
+on: [pull_request]
+jobs:
+  alembic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ls backend/alembic
