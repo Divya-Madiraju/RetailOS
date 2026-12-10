@@ -60,8 +60,16 @@ from app.models.store import (
     Region,
     StoreBranch,
 )
+from app.models.workforce import (
+    AttendanceRecord,
+    EmployeeProfile,
+    LeaveRequest,
+    PayrollRecord,
+    ShiftSchedule,
+)
 
 __all__ = [
+    "AttendanceRecord",
     "AuditLog",
     "Barcode",
     "BranchMetricSnapshot",
@@ -70,15 +78,18 @@ __all__ = [
     "Category",
     "Customer",
     "CustomerFeedback",
+    "EmployeeProfile",
     "GoodsReceipt",
     "InventoryBalance",
     "InventoryReconciliation",
+    "LeaveRequest",
     "LoyaltyPointLedger",
     "LoyaltyProgram",
     "Organization",
     "POSOrder",
     "POSOrderItem",
     "POSPayment",
+    "PayrollRecord",
     "Permission",
     "PriceHistory",
     "Product",
@@ -95,6 +106,7 @@ __all__ = [
     "RolePermission",
     "SalesOrder",
     "SalesOrderItem",
+    "ShiftSchedule",
     "StockBatch",
     "StockMovement",
     "StockTransfer",
