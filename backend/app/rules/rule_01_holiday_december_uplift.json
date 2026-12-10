@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-01-holiday-december-uplift",
+  "description": "December peak holiday demand uplift rule",
+  "sample_month": 12,
+  "sample_day": 20,
+  "expected_multiplier": 1.35
+}
