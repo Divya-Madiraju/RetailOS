@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-10-reorder-safety-buffer",
+  "description": "Safety stock reorder threshold rule",
+  "sample_month": 8,
+  "sample_day": 14,
+  "expected_multiplier": 1.0
+}
