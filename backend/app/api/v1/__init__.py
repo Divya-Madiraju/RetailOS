@@ -10,6 +10,7 @@ from app.api.v1.pos import router as pos_router
 from app.api.v1.procurement import router as procurement_router
 from app.api.v1.sales import router as sales_router
 from app.api.v1.stores import router as stores_router
+from app.api.v1.workforce import router as workforce_router
 
 api_v1_router = APIRouter()
 api_v1_router.include_router(auth_router)
@@ -20,3 +21,4 @@ api_v1_router.include_router(pos_router)
 api_v1_router.include_router(crm_router)
 api_v1_router.include_router(procurement_router)
 api_v1_router.include_router(sales_router)
+api_v1_router.include_router(workforce_router)
