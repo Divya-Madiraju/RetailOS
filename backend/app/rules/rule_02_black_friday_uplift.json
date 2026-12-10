@@ -1,0 +1,7 @@
+{
+  "rule_id": "retailos-02-black-friday-uplift",
+  "description": "November Black Friday demand uplift rule",
+  "sample_month": 11,
+  "sample_day": 25,
+  "expected_multiplier": 1.4
+}
