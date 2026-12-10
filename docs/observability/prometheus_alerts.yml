@@ -1,0 +1,6 @@
+groups:
+  - name: retailos-pos
+    rules:
+      - alert: HighPosCheckoutLatency
+        expr: histogram_quantile(0.95, rate(retailos_pos_duration_seconds_bucket[5m])) > 0.4
+        for: 3m
