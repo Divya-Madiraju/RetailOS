@@ -1,0 +1,9 @@
+name: Bug Report
+description: Report a defect in RetailOS backend, ML, or frontend
+body:
+  - type: input
+    id: module
+    attributes:
+      label: Module
+    validations:
+      required: true
