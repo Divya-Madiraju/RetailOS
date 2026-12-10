@@ -27,6 +27,13 @@ from app.models.inventory import (
     StockTransferItem,
     Warehouse,
 )
+from app.models.pos import (
+    CashRegister,
+    POSOrder,
+    POSOrderItem,
+    POSPayment,
+    RegisterSession,
+)
 from app.models.store import (
     BranchMetricSnapshot,
     BranchStaffAssignment,
@@ -39,10 +46,14 @@ __all__ = [
     "Barcode",
     "BranchMetricSnapshot",
     "BranchStaffAssignment",
+    "CashRegister",
     "Category",
     "InventoryBalance",
     "InventoryReconciliation",
     "Organization",
+    "POSOrder",
+    "POSOrderItem",
+    "POSPayment",
     "Permission",
     "PriceHistory",
     "Product",
@@ -50,6 +61,7 @@ __all__ = [
     "ProductVariant",
     "ReconciliationLine",
     "Region",
+    "RegisterSession",
     "Role",
     "RolePermission",
     "StockBatch",
