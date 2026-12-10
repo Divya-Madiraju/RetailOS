@@ -1,0 +1,10 @@
+name: NPM Audit
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm --prefix frontend audit --audit-level=high || true
