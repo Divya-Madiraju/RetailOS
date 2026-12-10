@@ -6,6 +6,7 @@ from app.api.v1.auth import router as auth_router
 from app.api.v1.catalog import router as catalog_router
 from app.api.v1.crm import router as crm_router
 from app.api.v1.finance import router as finance_router
+from app.api.v1.intelligence import router as intelligence_router
 from app.api.v1.inventory import router as inventory_router
 from app.api.v1.pos import router as pos_router
 from app.api.v1.procurement import router as procurement_router
@@ -24,3 +25,4 @@ api_v1_router.include_router(procurement_router)
 api_v1_router.include_router(sales_router)
 api_v1_router.include_router(workforce_router)
 api_v1_router.include_router(finance_router)
+api_v1_router.include_router(intelligence_router)
